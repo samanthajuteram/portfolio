@@ -1,0 +1,35 @@
+{
+  "name": "samantha-juteram-portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "^0.7.36",
+    "@fontsource-variable/libre-franklin": "^6.0.2",
+    "@fontsource/league-gothic": "^6.0.2",
+    "@fontsource/limelight": "^6.0.0",
+    "@fontsource/yesteryear": "^6.0.0",
+    "@stylexjs/stylex": "^0.19.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "^0.7.36",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "d3-geo": "^3.1.2",
+    "oxlint": "^1.98.0",
+    "topojson-client": "^3.1.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
+    "world-atlas": "^2.0.2"
+  }
+}
